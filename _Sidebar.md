@@ -1,0 +1,1 @@
+Documentation and insights from writing/experimenting with game from 1994. 
