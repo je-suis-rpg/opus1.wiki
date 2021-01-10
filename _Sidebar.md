@@ -1,1 +1,1 @@
-Documentation and insights from writing/experimenting with game from 1994. 
+Documentation and insights from writing/experimenting with game code from 1994. 
